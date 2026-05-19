@@ -1,0 +1,12 @@
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\bin\Debug\net8.0\CarManagementSystem.DAL.deps.json
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\bin\Debug\net8.0\CarManagementSystem.DAL.dll
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\bin\Debug\net8.0\CarManagementSystem.DAL.pdb
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\CarManagementSystem.DAL.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\CarManagementSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\CarManagementSystem.DAL.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\CarManagementSystem.DAL.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\CarManagementSystem.DAL.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\CarManagementSystem.DAL.dll
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\refint\CarManagementSystem.DAL.dll
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\CarManagementSystem.DAL.pdb
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.DAL\obj\Debug\net8.0\ref\CarManagementSystem.DAL.dll

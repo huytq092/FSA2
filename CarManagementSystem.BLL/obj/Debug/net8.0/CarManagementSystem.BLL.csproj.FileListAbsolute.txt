@@ -1,0 +1,15 @@
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\bin\Debug\net8.0\CarManagementSystem.BLL.deps.json
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\bin\Debug\net8.0\CarManagementSystem.BLL.dll
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\bin\Debug\net8.0\CarManagementSystem.BLL.pdb
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\bin\Debug\net8.0\CarManagementSystem.DAL.dll
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\bin\Debug\net8.0\CarManagementSystem.DAL.pdb
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\CarManagementSystem.BLL.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\CarManagementSystem.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\CarManagementSystem.BLL.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\CarManagementSystem.BLL.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\CarManagementSystem.BLL.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\CarManag.8E8019FF.Up2Date
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\CarManagementSystem.BLL.dll
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\refint\CarManagementSystem.BLL.dll
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\CarManagementSystem.BLL.pdb
+C:\Users\admin\OneDrive\Documents\Fall2025\PRN212\CarManagementSystem\CarManagementSystem.BLL\obj\Debug\net8.0\ref\CarManagementSystem.BLL.dll
